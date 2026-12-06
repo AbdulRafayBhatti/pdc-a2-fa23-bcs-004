@@ -1,0 +1,18 @@
+# Kaggle credentials - NEVER upload these
+kaggle.json
+**/kaggle.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Logs
+*.log
