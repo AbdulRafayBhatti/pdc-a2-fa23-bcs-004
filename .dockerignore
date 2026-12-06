@@ -1,0 +1,12 @@
+.git
+.venv
+__pycache__
+*.pyc
+kaggle
+data
+test.jpg
+train.txt
+test.txt
+split.py
+config
+README.md
