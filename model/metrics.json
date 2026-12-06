@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.8327,
+  "model_version": "build-0",
+  "trained_on_batch": "none",
+  "gpus": 2,
+  "train_minutes": 37.8,
+  "student_id": "FA23-BCS-004",
+  "epochs": 18,
+  "global_batch_size": 128,
+  "avg_epoch_seconds": 126.0,
+  "benchmark": {
+    "1_gpu_full_epoch_seconds": 225.7,
+    "2_gpu_full_epoch_seconds": 127.6,
+    "speedup": 1.769
+  }
+}
